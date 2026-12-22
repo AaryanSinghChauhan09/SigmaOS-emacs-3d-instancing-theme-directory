@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `sigmaos-emacs-3d-instancing-theme-directory`
+- **Provides:** sigmaos-emacs-3d-instancing-theme-directory
 - **Depends on:** —
 
 ## What's next
