@@ -4,7 +4,7 @@ Emacs 3D instancing theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-instancing-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
