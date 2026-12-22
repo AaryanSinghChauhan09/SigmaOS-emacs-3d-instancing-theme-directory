@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-instancing-theme-directory
 
-- **Description:** Emacs 3D instancing theme directory — SigmaOS component
+- **Description:** Emacs 3D instancing theme directory
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
