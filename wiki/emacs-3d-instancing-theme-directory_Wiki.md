@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-instancing-theme-directory Component Wiki
 
-Emacs 3D instancing theme directory
+Emacs 3D instancing theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
